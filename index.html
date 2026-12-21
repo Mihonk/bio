@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mihonk The Cat | Graphic Designer - Portofolio</title>
+<meta name="description" content="Portofolio Mihonk The Cat, desainer grafis dari Bandung Barat, Jawa Barat. Poster, iklan produk, dan tulisan seputar desain.">
+<meta name="theme-color" content="#4A6CDA">
+<meta property="og:title" content="Mihonk The Cat | Graphic Designer">
+<meta property="og:description" content="Poster, iklan produk, dan tulisan seputar desain grafis.">
+<meta property="og:type" content="website">
+<!-- Setelah website online, tambahkan baris ini (URL harus lengkap):
+<meta property="og:image" content="https://DOMAIN-ANDA/images/foto-profil.svg"> -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234A6CDA'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='800' text-anchor='middle' fill='white' font-family='Arial'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light;--ink:#101114;--muted:#51545d;--red:#4A6CDA;--paper:#f7f8fc;--line:#111318;--hbg:#dce0ef}
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+  body{margin:0;min-height:100vh;overflow-x:clip;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.55;background:linear-gradient(180deg,#dce0ef 0%,#e9ecf5 52%,#fff 100%) fixed}
+  body:has(dialog[open]){overflow:hidden}
+  img{max-width:100%;display:block}a{color:inherit}button{font:inherit}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+  [hidden]{display:none!important}
+  .skip{position:absolute;left:-999px;top:0;z-index:99;padding:10px 16px;background:#fff;border-radius:8px}.skip:focus{left:12px;top:12px}
+  .page{width:min(100% - 64px,1120px);margin-inline:auto;padding:0 0 52px}
+
+  /* Header menempel saat scroll */
+  header{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;margin-bottom:72px;padding:20px 0}
+  header::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:var(--hbg)}
+  .menu-btn{display:grid;gap:6px;padding:8px 0;border:0;background:transparent;cursor:pointer}
+  .menu-btn span{width:42px;height:4px;border-radius:3px;background:var(--ink)}
+  .site-title{font-size:clamp(1.5rem,3.1vw,2.35rem);font-weight:800;letter-spacing:.16em}
+  nav#menu{position:absolute;z-index:30;top:calc(100% - 4px);left:0;display:none;min-width:220px;padding:10px;background:#fff;border:1px solid #d7d9e2;border-radius:14px;box-shadow:0 14px 36px #1112}
+  nav#menu.open{display:block}nav#menu a{display:block;padding:11px 14px;border-radius:8px;text-decoration:none;font-weight:600}nav#menu a:hover{background:#eef0f7}
+
+  /* About */
+  .about{display:grid;grid-template-columns:minmax(260px,.88fr) minmax(0,1.55fr);gap:44px;align-items:start}
+  .photo{width:100%;aspect-ratio:1/1;overflow:hidden;border-radius:28px;background:var(--red)}
+  .photo img{width:100%;height:100%;object-fit:cover}
+  .about h1{margin:0;font-size:clamp(1.8rem,3vw,2.25rem);font-weight:800;letter-spacing:.07em;line-height:1.15}
+  .role{margin:7px 0 22px;color:#555965;font-size:.78rem;font-weight:600;letter-spacing:.38em;text-transform:uppercase}
+  .bio{max-width:66ch;margin:0;font-size:clamp(.9rem,1.15vw,1.02rem);line-height:1.65}
+  .cta{display:inline-flex;align-items:center;margin-top:22px;padding:12px 22px;border-radius:99px;background:var(--red);color:#fff;font-weight:700;font-size:.9rem;text-decoration:none;transition:background .15s,transform .15s}
+  .cta:hover{background:#b80f13;transform:translateY(-1px)}
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px}
+  .contact h2{margin:0 0 12px;font-size:.86rem;font-weight:800;letter-spacing:.07em}
+  .contact ul{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+  .contact li{display:flex;align-items:center;gap:10px;min-width:0;font-size:.82rem;overflow-wrap:anywhere}
+  .contact li a{text-decoration:none}.contact li a:hover{text-decoration:underline;text-underline-offset:3px}
+  .ico{flex:0 0 25px;width:25px;height:25px;display:grid;place-items:center}
+  .ico svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .ico.fill{border-radius:50%;background:var(--ink);color:#fff}.ico.fill svg{width:15px;height:15px}
+
+  /* Software */
+  .software{display:flex;align-items:center;gap:34px;min-height:112px;margin-top:54px;padding:18px 0;border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+  .software h2,.block h2.title{flex:none;margin:0;font-size:clamp(1.35rem,2.4vw,1.8rem);font-weight:800;letter-spacing:.08em}
+  .tools{display:flex;flex:1;align-items:center;justify-content:space-around;min-width:0}
+  .tool{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0}.tool+.tool{border-left:3px solid var(--line)}
+  .tool img{width:clamp(42px,5vw,62px);height:clamp(42px,5vw,62px);object-fit:cover}.tool img.round{border-radius:50%}.tool img.sq{border-radius:12px}.tool img.asli{object-fit:contain;border-radius:0}
+  .tool span{font-size:.7rem;font-weight:600;color:var(--muted);text-align:center}
+
+  /* Blok umum */
+  .software+.block{border-top:0;margin-top:30px}
+  .block{margin-top:48px;padding-top:30px;border-top:2px solid var(--line)}
+  .block h2.title{margin-bottom:20px}
+
+  /* Proyek: grid fleksibel, jumlah karya bebas */
+  .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;gap:16px}
+  .card{position:relative;display:block;width:100%;aspect-ratio:4/5;padding:0;overflow:hidden;border:0;background:#d4d7e1;cursor:zoom-in;transition:box-shadow .25s}
+  .card.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;height:auto}
+  .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+  .card:hover img{transform:scale(1.035)}.card:hover{box-shadow:0 10px 26px #11122233}
+  .card .cap{position:absolute;inset:auto 0 0 0;padding:26px 12px 10px;color:#fff;font-size:.78rem;font-weight:600;text-align:left;background:linear-gradient(transparent,#000b);opacity:0;transition:opacity .25s}
+  .card:hover .cap,.card:focus-visible .cap,.card.broken .cap{opacity:1}
+  .card.broken{background:#cfd3e0}.card.broken img{display:none}.card.broken .cap{background:none;color:var(--ink);inset:0;display:grid;place-items:center;text-align:center}
+  @media(hover:none){.card .cap{opacity:1}}
+
+  /* Video */
+  .vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .vcard{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;overflow:hidden;border:0;background:#0e1016;cursor:pointer;text-align:left}
+  .vcard img,.vcard video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+  .vcard:hover img,.vcard:hover video{transform:scale(1.035)}
+  .vcard .play{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;display:grid;place-items:center;border-radius:50%;background:#df171bee;box-shadow:0 4px 16px #0006}
+  .vcard .play::after{content:"";margin-left:4px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff}
+  .vcard .vt{position:absolute;inset:auto 0 0 0;padding:28px 14px 10px;color:#fff;font-size:.8rem;font-weight:600;background:linear-gradient(transparent,#000c)}
+
+  /* Tulisan & testimoni */
+  .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .post{padding:20px;background:#fff;border:1px solid #d9dbe3;border-radius:16px;box-shadow:0 6px 20px #15172a0b}
+  .post .meta,.reader .meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:.72rem}
+  .tag{padding:2px 10px;border-radius:99px;background:var(--ink);color:#fff;font-size:.72rem}
+  .post h3{margin:12px 0 8px;font-size:1.05rem;line-height:1.35}.post p{margin:0;font-size:.86rem;line-height:1.7;color:#41434b}
+  .post button.more{margin-top:16px;padding:0 0 3px;border:0;border-bottom:2px solid var(--ink);background:none;font-size:.8rem;font-weight:700;cursor:pointer}
+  .post blockquote{margin:0;font-size:.92rem;line-height:1.7;color:#2c2e35}
+  .post .who{margin-top:14px;font-size:.8rem;font-weight:700}.post .who small{display:block;font-weight:400;color:var(--muted)}
+  .empty{font-size:.9rem;color:var(--muted)}
+  footer{margin-top:48px;padding-top:18px;border-top:2px solid var(--line);text-align:center;color:var(--muted);font-size:.78rem}
+
+  /* Dialog */
+  dialog{max-width:94vw;max-height:94vh;padding:0;border:0;background:transparent;overflow:visible}dialog::backdrop{background:#090b12d9;backdrop-filter:blur(4px)}
+  .frame{position:relative}
+  .close{position:absolute;top:10px;right:10px;z-index:3;width:42px;height:42px;border:0;border-radius:50%;background:#fff;color:#111;font-size:1.5rem;font-weight:800;cursor:pointer;box-shadow:0 4px 18px #0004}
+  #viewer{width:min(1000px,94vw)}
+  .vwrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;max-height:92vh;overflow:hidden;background:#fff;border-radius:18px}
+  .vimg{display:grid;place-items:center;background:#0e1016}
+  .vimg img{width:100%;height:min(82vh,760px);object-fit:contain}
+  .vinfo{display:flex;flex-direction:column;gap:12px;padding:28px 24px 20px;overflow:auto}
+  .vinfo h3{margin:0 40px 0 0;font-size:1.25rem;line-height:1.3}.vinfo p{margin:0;font-size:.9rem;line-height:1.7;color:#41434b}
+  .vinfo .tag{align-self:flex-start}
+  .vinfo dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:.82rem}.vinfo dt{font-weight:700}.vinfo dd{margin:0;color:var(--muted)}
+  .vnav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:14px;border-top:1px solid #e3e5ec;font-size:.8rem;color:var(--muted)}
+  .vnav span{white-space:nowrap}.vnav button{padding:8px 12px;border:1.5px solid var(--ink);border-radius:99px;background:#fff;font-size:.8rem;font-weight:700;cursor:pointer}.vnav button:hover{background:var(--ink);color:#fff}
+  #videoDlg{width:min(960px,94vw)}#videoDlg.tall{width:min(400px,94vw)}#videoDlg.sqr{width:min(640px,94vw)}
+  .vp{max-height:94vh;overflow-y:auto;background:#fff;border-radius:18px}
+  .vpbox{position:relative;width:100%;background:#000}
+  .vpbox.r169{aspect-ratio:16/9}.vpbox.r916{aspect-ratio:9/16;max-height:72vh}.vpbox.r11{aspect-ratio:1/1;max-height:72vh}
+  .vpbox iframe,.vpbox video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:contain}
+  .vpinfo{padding:18px 22px 22px}.vpinfo h3{margin:0 0 8px;font-size:1.15rem;line-height:1.3}.vpinfo p{margin:10px 0 0;font-size:.9rem;line-height:1.7;color:#41434b}
+  .reader{width:min(680px,92vw);max-height:88vh;overflow:auto;padding:30px;background:#fff;border-radius:18px}.reader h3{margin:14px 40px 14px 0;font-size:1.5rem;line-height:1.3}.reader p{margin:0 0 14px;font-size:.95rem;line-height:1.8}
+  .reader .rel{margin-top:6px;padding:10px 16px;border:1.5px solid var(--ink);border-radius:99px;background:#fff;font-size:.82rem;font-weight:700;cursor:pointer}.reader .rel:hover{background:var(--ink);color:#fff}
+
+  @media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:760px){
+    .page{width:min(100% - 40px,600px)}header{margin-bottom:44px;padding:14px 0}
+    .about{grid-template-columns:minmax(150px,.72fr) minmax(0,1.28fr);gap:24px}.photo{border-radius:20px}
+    .contact{grid-template-columns:1fr;gap:16px}.contact li{font-size:.75rem}
+    .software{gap:18px;margin-top:38px;min-height:90px}.software h2{font-size:1.05rem}.tool img{width:42px;height:42px}
+    .grid{gap:10px}.posts{grid-template-columns:1fr 1fr}
+    .vwrap{grid-template-columns:1fr;overflow:auto}.vimg img{height:min(58vh,520px)}.vinfo{overflow:visible}
+  }
+  @media(max-width:520px){
+    .page{width:calc(100% - 36px)}header{margin-bottom:30px}.menu-btn span{width:34px;height:3px}
+    .site-title{font-size:1.2rem;letter-spacing:.12em}
+    .about{grid-template-columns:1fr;gap:22px}.photo{width:min(72%,260px);margin-inline:auto}
+    .about h1{font-size:1.7rem}.role{font-size:.65rem;letter-spacing:.3em;margin-bottom:15px}.bio{font-size:.88rem}
+    .contact{grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.contact h2{font-size:.68rem}.contact li{font-size:.66rem;gap:6px}
+    .ico{flex-basis:20px;width:20px;height:20px}.ico svg{width:18px;height:18px}
+    .software{align-items:flex-start;flex-direction:column;gap:14px;padding:16px 0}.tools{width:100%}.tool img{width:36px;height:36px}.tool span{font-size:.58rem}.tool+.tool{border-left-width:2px}
+    .block{margin-top:34px;padding-top:22px}.block h2.title{font-size:1.2rem}
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.card.big{grid-column:span 2;grid-row:span 1;aspect-ratio:16/11}.card.big img{object-position:center 22%}
+    .vgrid{grid-template-columns:1fr}.posts{grid-template-columns:1fr}.post{padding:17px}.reader{padding:22px}.card .cap{font-size:.7rem;padding:18px 8px 6px}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#tentang">Lewati ke konten</a>
+<div class="page">
+
+  <header>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span><span></span>
+    </button>
+    <nav id="menu" aria-label="Menu utama">
+      <a href="#tentang">About me</a>
+      <a href="#software" id="navSoftware">Software</a>
+      <a href="#proyek">My project</a>
+      <a href="#video" id="navVideo" hidden>Karya video</a>
+      <a href="#testimoni" id="navTesti" hidden>Testimoni</a>
+      <a href="#tulisan" id="navTulisan">Karya tulis</a>
+    </nav>
+    <div class="site-title">PORTOFOLIO</div>
+  </header>
+
+  <main>
+    <noscript><p class="empty">Aktifkan JavaScript untuk melihat portofolio ini.</p></noscript>
+
+    <section class="about" id="tentang">
+      <div class="photo"><img id="foto" src="images/foto-profil.svg" alt="Foto Mihonk The Cat" width="217" height="217" fetchpriority="high"></div>
+      <div>
+        <h1>ABOUT ME</h1>
+        <div class="role" id="peran">Graphic Designer</div>
+        <p class="bio" id="bio">Saya adalah Mihonk The Cat, entitas misterius yang terdampar di Rongga, Bandung Barat. Sejak tahun 2009, saya mengabdikan hidup untuk ilmu hitam bernama EDITING. Saya telah menaklukkan berbagai aplikasi dan software, beberapa di antaranya sekarang trauma kalau lihat saya login. Ambisi saya jadi desainer grafis profesional, biar bisa ngedit nasib sendiri.</p>
+        <a class="cta" id="cta" href="#tulisan" hidden></a>
+        <div class="contact">
+          <div><h2>CONTACT PERSON</h2><ul id="contact1"></ul></div>
+          <div><h2>MORE INFORMATION</h2><ul id="contact2"></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="software" id="software" aria-labelledby="swTitle">
+      <h2 id="swTitle">SOFTWARE :</h2>
+      <div class="tools" id="tools"></div>
+    </section>
+
+    <section class="block" id="proyek" aria-labelledby="pjTitle">
+      <h2 class="title" id="pjTitle">MY PROJECT :</h2>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="block" id="video" aria-labelledby="vdTitle" hidden>
+      <h2 class="title" id="vdTitle">KARYA VIDEO :</h2>
+      <div class="vgrid" id="vgrid"></div>
+    </section>
+
+    <section class="block" id="testimoni" aria-labelledby="tsTitle" hidden>
+      <h2 class="title" id="tsTitle">TESTIMONI :</h2>
+      <div class="posts" id="testi"></div>
+    </section>
+
+    <section class="block" id="tulisan" aria-labelledby="twTitle">
+      <h2 class="title" id="twTitle">KARYA TULIS :</h2>
+      <div class="posts" id="posts"></div>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+</div>
+
+<dialog id="viewer" aria-label="Pratinjau karya"><div class="frame" id="viewerFrame"></div></dialog>
+<dialog id="videoDlg" aria-label="Putar video"><div class="frame" id="videoFrame"></div></dialog>
+<dialog id="readerDlg" aria-label="Baca tulisan"><div class="frame" id="readerFrame"></div></dialog>
+
+<script>
+/* =====================================================================
+   PENGATURAN
+   Isi SHEET_ID dengan ID Google Sheets Anda agar data ditarik otomatis.
+   Kosongkan ("") untuk memakai data bawaan di bawah (DEFAULT_DATA).
+   Cara mendapatkan ID: lihat README.md
+   ===================================================================== */
+const CONFIG = {
+  SHEET_ID: "1Pvb3B9SV7pL2GZkJfddOzuVALtFUFL9BUpM1pUcawww",
+  TAB: { profil:"Profil", software:"Software", proyek:"Proyek", video:"Video", tulisan:"Tulisan", testimoni:"Testimoni" },
+  TIMEOUT_MS: 8000
+};
+
+/* =====================================================================
+   DATA BAWAAN (dipakai bila spreadsheet belum dihubungkan / gagal dimuat).
+   Isinya sama dengan file portofolio-data.xlsx.
+   ===================================================================== */
+const DEFAULT_DATA = {
+  profil: {
+    nama: "Mihonk The Cat",
+    peran: "Graphic Designer",
+    bio: "Saya adalah Mihonk The Cat, entitas misterius yang terdampar di Rongga, Bandung Barat. Sejak tahun 2009, saya mengabdikan hidup untuk ilmu hitam bernama EDITING. Saya telah menaklukkan berbagai aplikasi dan software, beberapa di antaranya sekarang trauma kalau lihat saya login. Ambisi saya jadi desainer grafis profesional, biar bisa ngedit nasib sendiri.",
+    email: "fzachmd@gmail.com",
+    whatsapp: "6282116673833",
+    whatsapp_tampil: "+62 821 1667 3833",
+    instagram: "fzachmd",
+    pinterest: "https://pin.it/6OJM238iG",
+    cta_teks: "Hubungi saya untuk proyek",
+    cta_pesan: "Halo Mihonk The Cat, saya tertarik dengan portofolio Anda.",
+    foto: "images/foto-profil.svg",
+    footer: "All Rights Reserved."
+  },
+  software: [
+    { nama:"Canva",     ikon:"images/ikon-canva.svg",     bentuk:"asli" },
+    { nama:"Figma",  ikon:"images/ikon-figma.svg",  bentuk:"asli" },
+    { nama:"Illustrator",  ikon:"images/ikon-Illustrator.svg",  bentuk:"asli" },
+    { nama:"Blender",   ikon:"images/ikon-Blender.svg",   bentuk:"asli" },
+    { nama:"CorelDRAW", ikon:"images/ikon-Coreldraw.svg", bentuk:"asli" }
+  ],
+  proyek: [
+    { judul:"Sketch Illustration", gambar:"images/waifu.svg", kategori:"Poster", unggulan:true },
+    { judul:"Prototype UI/UX Earphone Marketplace Web",     gambar:"images/uiux.svg",     kategori:"Layout Design" },
+    { judul:"Prototipe Jersey Chelsea 2026/27",                 gambar:"images/jersey.svg",                 kategori:"Prototype" },
+    { judul:"Poster Ghibli",         gambar:"images/kopi.svg",         kategori:"ilustrasi" },
+    { judul:"Poster Britsh Concept",    gambar:"images/lampard.svg",    kategori:"Poster ilustrasi" },
+    { judul:"Avatar Headshot Illustration",                  gambar:"images/head.svg",            kategori:"Ilustrasi" }
+  ],
+  tulisan: [
+    {
+      judul:"Hierarki, Kontras, dan Ruang Kosong: 3 Prinsip Dasar Desain", tanggal:"2026-12-10", kategori:"Edukasi",
+      ringkas:"Tiga prinsip sederhana yang dipakai semua desainer profesional. Kalau paham ini, poster buatanmu langsung naik kelas.",
+      isi:"Pertama, hierarki visual. Artinya, elemen paling penting harus paling menonjol. Judul dibuat paling besar, lalu subjudul, lalu keterangan. Mata manusia membaca dari yang terbesar ke yang terkecil, jadi urutkan informasi sesuai kepentingan, bukan sesuai urutan kamu mengetiknya.\n\nKedua, kontras. Kontras adalah perbedaan yang jelas antara teks dan latar, atau antara produk dan background. Teks putih di atas latar kuning muda itu contoh kontras buruk: bagus di mata desainer, tapi tidak terbaca di mata pembeli. Uji selalu dengan cara menyipitkan mata atau mengecilkan desain. Kalau masih terbaca, kontrasmu aman.\n\nKetiga, ruang kosong atau white space. Banyak pemula takut ada area kosong, lalu mengisi semua sudut dengan stiker, teks, dan ornamen. Padahal ruang kosong memberi napas pada desain dan mengarahkan mata ke produk. Brand mewah justru memakai banyak ruang kosong, karena kosong itu terasa mahal dan percaya diri.\n\nLatihan sederhananya: ambil poster lamamu, hapus 30 persen elemennya, besarkan judulnya, dan beri jarak lebih lega antar teks. Bandingkan hasilnya. Hampir selalu versi yang lebih kosong terlihat lebih profesional.",
+      proyek_terkait:"Poster Ghibli"
+    },
+    {
+      judul:"Mengenal Aplikasi Desain: Canva, Blender, Figma, Illustrator, dan CorelDRAW", tanggal:"2026-12-15", kategori:"Edukasi",
+      ringkas:"Bingung pilih aplikasi desain? Ini fungsi masing-masing aplikasi dan kapan waktu yang tepat untuk memakainya.",
+      isi:"Setiap aplikasi desain dibuat untuk pekerjaan yang berbeda. Memahami fungsinya akan menghemat banyak waktu dan membuat hasilmu lebih maksimal.\n\nCanva adalah aplikasi desain berbasis template untuk kebutuhan cepat seperti poster, feed media sosial, story, dan presentasi. Kelebihannya praktis dan bisa dipakai pemula tanpa instalasi berat. Kekurangannya, desain mudah terlihat mirip dengan orang lain kalau hanya memakai template apa adanya.\n\nBlender adalah software 3D gratis untuk membuat objek tiga dimensi, animasi, dan menggabungkan elemen visual dengan pencahayaan yang realistis. Cocok untuk mockup produk, visual iklan, dan efek yang tidak bisa dibuat di aplikasi 2D. Kekurangannya, butuh komputer yang cukup kuat dan waktu belajar yang lebih lama.\n\nFigma adalah aplikasi desain antarmuka atau UI/UX yang berjalan di browser. Figma unggul dalam presisi layout, kolaborasi tim secara real-time, dan pembuatan prototipe aplikasi atau website. Banyak desainer juga memakainya untuk layout media sosial karena rapi dan ringan.\n\nAdobe Illustrator adalah standar industri untuk desain vektor seperti logo, ikon, dan ilustrasi. File vektor tidak akan pecah walau diperbesar sebesar billboard. Illustrator cocok untuk branding profesional, tapi berbayar dan butuh latihan untuk menguasai pen tool-nya.\n\nCorelDRAW juga aplikasi vektor, sangat populer di percetakan Indonesia untuk banner, stiker, undangan, dan sablon. Kelebihannya cepat untuk pekerjaan cetak dan banyak tempat printing yang menerimanya. Untuk logo dan desain siap cetak, CorelDRAW masih sangat bisa diandalkan.\n\nKesimpulannya, tidak ada aplikasi yang paling baik untuk semua hal. Pemula bisa mulai dari Canva, naik ke Figma untuk layout, lalu belajar Illustrator atau CorelDRAW untuk vektor, dan Blender kalau ingin masuk ke dunia 3D. Pilih berdasarkan kebutuhan proyekmu, bukan ikut-ikutan tren.",
+      proyek_terkait:""
+    },
+    {
+      judul:"Panduan Lengkap Memilih Warna dan Font agar Desain Terlihat Profesional", tanggal:"2026-12-18", kategori:"Edukasi",
+      ringkas:"Warna dan font menentukan kesan pertama desainmu. Pelajari aturan 3 warna, 2 font, dan cara mengujinya seperti desainer profesional.",
+      isi:"Warna dan font adalah dua hal pertama yang dinilai orang, bahkan sebelum mereka membaca isi desainmu. Salah memilih keduanya membuat desain terlihat amatir, sebagus apa pun gambarnya. Kabar baiknya, ada aturan sederhana yang bisa dipelajari siapa saja.\n\nPertama, pahami psikologi warna secara dasar. Biru memberi kesan percaya dan tenang, cocok untuk teknologi dan kesehatan. Merah memberi kesan berani dan mendesak, sering dipakai untuk promo dan makanan. Hijau identik dengan alami dan segar. Kuning ceria dan menarik perhatian, tapi mudah membuat mata lelah kalau berlebihan. Hitam dan emas memberi kesan mewah. Pilih warna berdasarkan perasaan yang ingin kamu sampaikan, bukan warna favoritmu pribadi.\n\nKedua, gunakan aturan 60-30-10. Enam puluh persen desain diisi warna dominan, tiga puluh persen warna pendukung, dan sepuluh persen warna aksen untuk hal paling penting seperti harga atau tombol beli. Aturan ini membuat desain seimbang dan tidak bertabrakan. Kalau bingung mencari kombinasi, ambil warna dari foto produkmu, lalu gunakan roda warna untuk mencari pasangan kontrasnya.\n\nKetiga, batasi font maksimal dua jenis. Satu font berkarakter untuk judul, satu font bersih untuk isi teks. Font judul boleh tebal dan unik, tapi font isi harus mudah dibaca di layar ponsel. Hindari font dekoratif yang meliuk-liuk untuk kalimat panjang. Perhatikan juga jarak antar huruf dan antar baris: terlalu rapat membuat sesak, terlalu renggang membuat teks terasa tercerai.\n\nKeempat, perhatikan ukuran dan hierarki font. Judul minimal dua kali lebih besar dari teks isi. Informasi tambahan seperti alamat atau syarat promo dibuat paling kecil, tapi tetap terbaca. Jangan membuat semua teks tebal dan besar, karena kalau semuanya penting, artinya tidak ada yang penting.\n\nKelima, uji desainmu di ukuran kecil. Kecilkan sampai sebesar thumbnail Instagram, lalu lihat dari jarak satu lengan. Apakah judul masih terbaca? Apakah produk masih jadi pusat perhatian? Apakah warnanya masih jelas? Desain yang lolos uji ukuran kecil hampir pasti bagus di ukuran besar, tapi tidak berlaku sebaliknya.\n\nKeenam, jaga konsistensi. Gunakan palet warna dan pasangan font yang sama untuk satu brand secara berulang. Konsistensi membuat orang mengenali brandmu hanya dari sekilas lihat. Inilah alasan brand besar tidak ganti-ganti warna setiap minggu.\n\nTerakhir, simpan setiap kombinasi warna dan font yang berhasil ke dalam catatan atau folder referensi. Lama-lama kamu punya perpustakaan gaya sendiri dan tidak perlu mulai dari nol setiap ada proyek baru.\n\nMulailah praktik dari satu poster: batasi 3 warna, 2 font, terapkan aturan 60-30-10, lalu uji di ukuran kecil. Ulangi di proyek berikutnya. Desain profesional bukan hasil bakat bawaan, tapi hasil keputusan kecil yang benar dan diulang terus-menerus.",
+      proyek_terkait:""
+    }
+  ],
+  video: [],
+  testimoni: []
+};
+
+/* ======================= Utilitas ======================= */
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const yes = (v, def = true) => { const t = String(v ?? "").trim(); return t === "" ? def : /^(ya|yes|y|true|1|tampil)$/i.test(t); };
+const safeUrl = u => { u = String(u || "").trim(); return /^(https?:\/\/|mailto:)/i.test(u) ? u : ""; };
+const paras = t => String(t || "").split(/\r?\n\s*\r?\n|\s*\|\|\s*/).map(x => x.trim()).filter(Boolean);
+const fmtTgl = iso => /^\d{4}-\d{2}-\d{2}$/.test(iso || "") ? new Date(iso + "T00:00:00").toLocaleDateString("id-ID", { day:"numeric", month:"long", year:"numeric" }) : "";
+
+// Gambar: nama file saja (otomatis dari folder images/), path, URL, atau link Google Drive.
+function imgUrl(v) {
+  v = String(v || "").trim();
+  if (!v) return "";
+  const d = v.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?[^ ]*?id=)([\w-]+)/);
+  if (d) return `https://drive.google.com/thumbnail?id=${d[1]}&sz=w1600`;
+  if (/^https?:\/\//i.test(v)) return v;
+  if (/^[\w\-./% ()]+$/.test(v)) return encodeURI(v.includes("/") ? v : "images/" + v);
+  return "";
+}
+
+// Nomor WhatsApp: terima 08xx, 8xx, +62 8xx, atau 62 8xx
+function waNumber(v) {
+  let d = String(v || "").replace(/\D/g, "");
+  if (d.startsWith("0")) d = "62" + d.slice(1); else if (d.startsWith("8")) d = "62" + d;
+  return d.length >= 10 && d.length <= 15 ? d : "";
+}
+const waHref = (n, msg) => `https://wa.me/${n}` + (msg ? `?text=${encodeURIComponent(msg)}` : "");
+
+/* ======================= Spreadsheet (Google Sheets) ======================= */
+function parseCSV(text) {
+  const rows = []; let row = [], cur = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i+1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(cur); cur = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && text[i+1] === "\n") i++; row.push(cur); cur = ""; rows.push(row); row = []; }
+    else cur += c;
+  }
+  if (cur !== "" || row.length) { row.push(cur); rows.push(row); }
+  return rows.filter(r => r.some(x => x.trim() !== ""));
+}
+function toObjects(rows) {
+  const [h, ...b] = rows;
+  const keys = h.map(k => k.trim().toLowerCase().replace(/\s+/g, "_"));
+  return { keys, list: b.map(r => Object.fromEntries(keys.map((k, i) => [k, (r[i] ?? "").trim()]))) };
+}
+const normalizers = {
+  profil: list => Object.fromEntries(list.filter(r => r.kunci && r.kunci.toLowerCase() !== "kunci" && r.nilai !== "").map(r => [r.kunci.toLowerCase(), r.nilai])),
+  software: list => list.filter(r => r.nama && yes(r.tampil)).map(r => ({ nama:r.nama, ikon:r.ikon, bentuk:r.bentuk })),
+  proyek: list => list.filter(r => r.judul && r.gambar && yes(r.tampil)).map(r => ({ judul:r.judul, gambar:r.gambar, kategori:r.kategori, klien:r.klien, peran:r.peran, software:r.software, deskripsi:r.deskripsi, unggulan:yes(r.unggulan, false) })),
+  video: list => list.filter(r => r.judul && r.sumber && yes(r.tampil)).map(r => ({ judul:r.judul, sumber:r.sumber, poster:r.poster, kategori:r.kategori, rasio:r.rasio, deskripsi:r.deskripsi })),
+  tulisan: list => list.filter(r => r.judul && yes(r.tampil)).map(r => ({ judul:r.judul, tanggal:r.tanggal, kategori:r.kategori, ringkas:r.ringkas, isi:r.isi, proyek_terkait:r.proyek_terkait })),
+  testimoni: list => list.filter(r => r.nama && r.isi && yes(r.tampil)).map(r => ({ nama:r.nama, jabatan:r.jabatan, isi:r.isi }))
+};
+const requiredKey = { profil:"kunci", software:"nama", proyek:"judul", video:"judul", tulisan:"judul", testimoni:"nama" };
+
+async function fetchTab(key) {
+  const url = `https://docs.google.com/spreadsheets/d/${encodeURIComponent(CONFIG.SHEET_ID)}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(CONFIG.TAB[key])}`;
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), CONFIG.TIMEOUT_MS);
+  try {
+    const res = await fetch(url, { signal: ctl.signal });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const text = await res.text();
+    if (/^\s*</.test(text)) throw new Error("Bukan CSV (cek pengaturan berbagi sheet)");
+    const rows = parseCSV(text);
+    if (!rows.length) return normalizers[key]([]);
+    const { keys, list } = toObjects(rows);
+    if (!keys.includes(requiredKey[key])) throw new Error("Kolom '" + requiredKey[key] + "' tidak ditemukan");
+    return normalizers[key](list);
+  } finally { clearTimeout(t); }
+}
+
+const CACHE_KEY = "portfolio_sheet_cache_v1";
+const loadCache = () => { try { return JSON.parse(localStorage.getItem(CACHE_KEY)) || null; } catch { return null; } };
+const saveCache = d => { try { localStorage.setItem(CACHE_KEY, JSON.stringify(d)); } catch {} };
+const merge = (base, over) => { const o = { ...base }; for (const k in over) o[k] = k === "profil" ? { ...base.profil, ...over.profil } : over[k]; return o; };
+
+let DATA = structuredClone(DEFAULT_DATA);
+const cached = loadCache();
+if (cached && CONFIG.SHEET_ID) DATA = merge(DATA, cached);
+
+async function syncSheet() {
+  const out = {};
+  await Promise.all(Object.keys(CONFIG.TAB).map(async k => {
+    try { out[k] = await fetchTab(k); } catch (e) { console.warn(`[Portofolio] Tab "${CONFIG.TAB[k]}" gagal dimuat, memakai data cadangan:`, e.message); }
+  }));
+  if (!Object.keys(out).length) return;
+  saveCache({ ...(loadCache() || {}), ...out });
+  const next = merge(merge(structuredClone(DEFAULT_DATA), loadCache() || {}), {});
+  if (JSON.stringify(next) !== JSON.stringify(DATA)) { DATA = next; renderAll(); }
+}
+
+/* ======================= Render ======================= */
+const SVG = {
+  mail:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+  wa:'<svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg>',
+  ig:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>',
+  pin:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M11 8c3-1 5 1 4 3s-3 2-3 5M10 20l2-8"/></svg>'
+};
+let PROJECTS = [];
+let current = 0;
+const viewer = $("viewer"), vFrame = $("viewerFrame"), readerDlg = $("readerDlg"), rFrame = $("readerFrame");
+
+function addClose(frame, dlg) {
+  const c = document.createElement("button");
+  c.className = "close"; c.type = "button"; c.textContent = "×"; c.setAttribute("aria-label", "Tutup");
+  c.addEventListener("click", () => dlg.close());
+  frame.appendChild(c);
+}
+
+function renderProfil() {
+  const p = DATA.profil;
+  document.title = `${p.nama} | ${p.peran} - Portofolio`;
+  $("peran").textContent = p.peran;
+  $("bio").textContent = p.bio;
+  const foto = $("foto"); const f = imgUrl(p.foto);
+  if (f && foto.getAttribute("src") !== f) foto.src = f;
+  foto.alt = "Foto " + p.nama;
+
+  const c1 = [], c2 = [];
+  if (p.email) c1.push(`<li><span class="ico fill">${SVG.mail}</span><a href="mailto:${esc(p.email)}">${esc(p.email)}</a></li>`);
+  const wa = waNumber(p.whatsapp);
+  if (wa) c1.push(`<li><span class="ico">${SVG.wa}</span><a href="${esc(waHref(wa, p.cta_pesan))}" target="_blank" rel="noopener">${esc(p.whatsapp_tampil || "+" + wa)}</a></li>`);
+  const ig = String(p.instagram || "").replace(/^https?:\/\/(www\.)?instagram\.com\//i, "").replace(/^@/, "").replace(/\/.*$/, "");
+  if (/^[\w.]+$/.test(ig)) c2.push(`<li><span class="ico">${SVG.ig}</span><a href="https://instagram.com/${esc(ig)}" target="_blank" rel="noopener">instagram.com/${esc(ig)}</a></li>`);
+  const pin = safeUrl(p.pinterest);
+  if (pin) c2.push(`<li><span class="ico">${SVG.pin}</span><a href="${esc(pin)}" target="_blank" rel="noopener">Pinterest</a></li>`);
+  $("contact1").innerHTML = c1.join("");
+  $("contact2").innerHTML = c2.join("");
+  $("contact1").parentElement.hidden = !c1.length;
+  $("contact2").parentElement.hidden = !c2.length;
+
+  const cta = $("cta");
+  if (wa && p.cta_teks) { cta.href = waHref(wa, p.cta_pesan); cta.target = "_blank"; cta.rel = "noopener"; cta.textContent = p.cta_teks; cta.hidden = false; }
+  else cta.hidden = true;
+
+  $("footer").innerHTML = `&copy; ${new Date().getFullYear()} ${esc(p.nama)}. ${esc(p.footer)}`;
+}
+
+// bentuk ikon: bulat | kotak | asli. Kosong: JPG dipotong kotak, PNG/SVG/WEBP ditampilkan apa adanya.
+function iconShape(s) {
+  const b = String(s.bentuk || "").toLowerCase();
+  if (/bulat|round/.test(b)) return "round";
+  if (/kotak|sq/.test(b)) return "sq";
+  if (/asli|original/.test(b)) return "asli";
+  return /\.(svg|png|webp)(\?|#|$)/i.test(s.ikon) ? "asli" : "sq";
+}
+
+function renderSoftware() {
+  const list = DATA.software.filter(s => imgUrl(s.ikon));
+  $("software").hidden = $("navSoftware").hidden = !list.length;
+  $("tools").innerHTML = list.map(s =>
+    `<div class="tool"><img class="${iconShape(s)}" src="${esc(imgUrl(s.ikon))}" alt="${esc(s.nama)}" width="62" height="62" loading="lazy" decoding="async"><span>${esc(s.nama)}</span></div>`).join("");
+  $("tools").querySelectorAll("img").forEach(i => i.addEventListener("error", () => { i.style.display = "none"; }));
+}
+
+function renderProyek() {
+  PROJECTS = DATA.proyek.map(p => ({ ...p, src: imgUrl(p.gambar) })).filter(p => p.src);
+  const grid = $("grid"); grid.replaceChildren();
+  if (!PROJECTS.length) { grid.innerHTML = '<p class="empty">Belum ada karya.</p>'; return; }
+  PROJECTS.forEach((p, i) => {
+    const b = document.createElement("button");
+    b.className = "card" + (p.unggulan ? " big" : ""); b.type = "button";
+    b.setAttribute("aria-label", "Lihat karya: " + p.judul);
+    b.innerHTML = `<img src="${esc(p.src)}" alt="${esc(p.judul)}" loading="lazy" decoding="async"><span class="cap">${esc(p.judul)}</span>`;
+    b.querySelector("img").addEventListener("error", () => b.classList.add("broken"));
+    b.addEventListener("click", () => { showProject(i); viewer.showModal(); });
+    grid.appendChild(b);
+  });
+}
+
+function showProject(i) {
+  current = (i + PROJECTS.length) % PROJECTS.length;
+  const p = PROJECTS[current];
+  const meta = [["Klien", p.klien], ["Peran", p.peran], ["Software", p.software]].filter(x => x[1]);
+  const many = PROJECTS.length > 1;
+  vFrame.replaceChildren();
+  const wrap = document.createElement("div"); wrap.className = "vwrap";
+  wrap.innerHTML = `
+    <div class="vimg"><img src="${esc(p.src)}" alt="${esc(p.judul)}"></div>
+    <div class="vinfo">
+      <h3>${esc(p.judul)}</h3>
+      ${p.kategori ? `<span class="tag">${esc(p.kategori)}</span>` : ""}
+      ${p.deskripsi ? paras(p.deskripsi).map(t => `<p>${esc(t)}</p>`).join("") : ""}
+      ${meta.length ? `<dl>${meta.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` : ""}
+      ${many ? `<div class="vnav"><button type="button" data-d="-1" aria-label="Karya sebelumnya">Sebelumnya</button><span>${current + 1} / ${PROJECTS.length}</span><button type="button" data-d="1" aria-label="Karya berikutnya">Berikutnya</button></div>` : ""}
+    </div>`;
+  wrap.querySelectorAll(".vnav button").forEach(b => b.addEventListener("click", () => showProject(current + Number(b.dataset.d))));
+  vFrame.appendChild(wrap);
+  addClose(vFrame, viewer);
+}
+
+function renderTulisan() {
+  const postsEl = $("posts"); postsEl.replaceChildren();
+  const sorted = [...DATA.tulisan].sort((a, b) => String(b.tanggal || "").localeCompare(String(a.tanggal || "")));
+  $("tulisan").hidden = $("navTulisan").hidden = !sorted.length;
+  sorted.forEach(t => {
+    const rel = PROJECTS.findIndex(p => p.judul.toLowerCase() === String(t.proyek_terkait || "").trim().toLowerCase());
+    const tgl = fmtTgl(t.tanggal);
+    const meta = `<div class="meta">${t.kategori ? `<span class="tag">${esc(t.kategori)}</span>` : ""}${tgl ? `<time datetime="${esc(t.tanggal)}">${tgl}</time>` : ""}</div>`;
+    const el = document.createElement("article"); el.className = "post";
+    el.innerHTML = `${meta}<h3>${esc(t.judul)}</h3><p>${esc(t.ringkas)}</p><button class="more" type="button">Baca selengkapnya</button>`;
+    el.querySelector(".more").addEventListener("click", () => {
+      rFrame.innerHTML = `<div class="reader" role="document">${meta}<h3>${esc(t.judul)}</h3>${paras(t.isi).map(x => `<p>${esc(x)}</p>`).join("")}${rel >= 0 ? `<button class="rel" type="button">Lihat karya: ${esc(PROJECTS[rel].judul)}</button>` : ""}</div>`;
+      const relBtn = rFrame.querySelector(".rel");
+      if (relBtn) relBtn.addEventListener("click", () => { readerDlg.close(); showProject(rel); viewer.showModal(); });
+      addClose(rFrame, readerDlg);
+      readerDlg.showModal();
+    });
+    postsEl.appendChild(el);
+  });
+}
+
+// Video: link YouTube (watch, youtu.be, shorts), link berbagi Google Drive, atau file .mp4/.webm/.mov
+function parseVideo(v) {
+  v = String(v || "").trim();
+  if (!v) return null;
+  let m = v.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/i);
+  if (m) return { type:"youtube", id:m[1] };
+  m = v.match(/drive\.google\.com\/file\/d\/([\w-]+)/i);
+  if (m) return { type:"drive", id:m[1] };
+  if (/\.(mp4|webm|mov|m4v|ogv)(\?.*)?$/i.test(v)) {
+    if (/^https?:\/\//i.test(v)) return { type:"file", url:v };
+    if (/^[\w\-./% ()]+$/.test(v)) return { type:"file", url:encodeURI(v.includes("/") ? v : "videos/" + v) };
+  }
+  return null;
+}
+let VIDEOS = [];
+const videoDlg = $("videoDlg"), vdFrame = $("videoFrame");
+
+function renderVideo() {
+  VIDEOS = DATA.video.map(v => ({ ...v, media: parseVideo(v.sumber) })).filter(v => v.media).map(v => ({
+    ...v, thumb: imgUrl(v.poster) || (v.media.type === "youtube" ? `https://i.ytimg.com/vi/${v.media.id}/hqdefault.jpg` : "")
+  }));
+  $("video").hidden = $("navVideo").hidden = !VIDEOS.length;
+  const g = $("vgrid"); g.replaceChildren();
+  VIDEOS.forEach((v, i) => {
+    const b = document.createElement("button");
+    b.className = "vcard"; b.type = "button"; b.setAttribute("aria-label", "Putar video: " + v.judul);
+    const media = v.thumb ? `<img src="${esc(v.thumb)}" alt="" loading="lazy" decoding="async">`
+      : v.media.type === "file" ? `<video src="${esc(v.media.url)}#t=0.1" preload="metadata" muted playsinline tabindex="-1"></video>` : "";
+    b.innerHTML = `${media}<span class="play" aria-hidden="true"></span><span class="vt">${esc(v.judul)}</span>`;
+    b.addEventListener("click", () => openVideo(i));
+    g.appendChild(b);
+  });
+}
+
+function openVideo(i) {
+  const v = VIDEOS[i], m = v.media;
+  const r = String(v.rasio || "").trim();
+  const cls = r === "9:16" ? "r916" : r === "1:1" ? "r11" : "r169";
+  videoDlg.className = r === "9:16" ? "tall" : r === "1:1" ? "sqr" : "";
+  const t = esc(v.judul);
+  const player = m.type === "youtube"
+    ? `<iframe src="https://www.youtube-nocookie.com/embed/${m.id}?autoplay=1&rel=0&playsinline=1" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
+    : m.type === "drive"
+    ? `<iframe src="https://drive.google.com/file/d/${m.id}/preview" title="${t}" allow="autoplay; fullscreen" allowfullscreen></iframe>`
+    : `<video src="${esc(m.url)}" controls autoplay playsinline ${v.thumb ? `poster="${esc(v.thumb)}"` : ""}></video>`;
+  vdFrame.innerHTML = `<div class="vp"><div class="vpbox ${cls}">${player}</div><div class="vpinfo"><h3>${t}</h3>${v.kategori ? `<span class="tag">${esc(v.kategori)}</span>` : ""}${paras(v.deskripsi).map(x => `<p>${esc(x)}</p>`).join("")}</div></div>`;
+  addClose(vdFrame, videoDlg);
+  videoDlg.showModal();
+}
+
+function renderTestimoni() {
+  const list = DATA.testimoni;
+  $("testimoni").hidden = $("navTesti").hidden = !list.length;
+  $("testi").innerHTML = list.map(t =>
+    `<figure class="post" style="margin:0"><blockquote>${esc(t.isi)}</blockquote><figcaption class="who">${esc(t.nama)}${t.jabatan ? `<small>${esc(t.jabatan)}</small>` : ""}</figcaption></figure>`).join("");
+}
+
+function renderAll() { renderProfil(); renderSoftware(); renderProyek(); renderVideo(); renderTestimoni(); renderTulisan(); }
+
+/* ======================= Interaksi ======================= */
+viewer.addEventListener("click", e => { if (e.target === viewer) viewer.close(); });
+readerDlg.addEventListener("click", e => { if (e.target === readerDlg) readerDlg.close(); });
+videoDlg.addEventListener("click", e => { if (e.target === videoDlg) videoDlg.close(); });
+videoDlg.addEventListener("close", () => vdFrame.replaceChildren());  // hentikan video saat ditutup
+viewer.addEventListener("keydown", e => {
+  if (PROJECTS.length < 2) return;
+  if (e.key === "ArrowRight") showProject(current + 1);
+  if (e.key === "ArrowLeft") showProject(current - 1);
+});
+
+const menuBtn = $("menuBtn"), menu = $("menu");
+const setMenu = open => { menu.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); };
+menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+menu.addEventListener("click", e => { if (e.target.tagName === "A") setMenu(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+document.addEventListener("click", e => { if (!menu.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false); });
+
+/* ======================= Mulai ======================= */
+renderAll();
+if (CONFIG.SHEET_ID) syncSheet();
+</script>
+</body>
+</html>
